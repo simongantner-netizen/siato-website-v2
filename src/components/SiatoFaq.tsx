@@ -69,10 +69,10 @@ const faq: FaqItem[] = [
       <>
         Wir, per E-Mail an{" "}
         <a
-          href="mailto:helpdesk@siato.ch"
+          href="mailto:info@alldates.ch"
           className="font-medium text-[#4e7717] underline decoration-[#80BA2B]/40 underline-offset-2 hover:decoration-[#80BA2B]"
         >
-          helpdesk@siato.ch
+          info@alldates.ch
         </a>
         .
       </>
